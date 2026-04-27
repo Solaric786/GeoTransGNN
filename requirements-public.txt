@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+torch
+torch-geometric
+rasterio
+pyproj
+scikit-image
+jupyter
